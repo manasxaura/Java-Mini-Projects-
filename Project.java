@@ -4,7 +4,6 @@ import java.util.Scanner;
 
 public class Project {
     public static void main(String[] args) {
-        // MINI PROJECT
 
         Scanner sc = new Scanner(System.in);
         int myNUmber = (int)(Math.random()*100);
@@ -31,3 +30,4 @@ public class Project {
 
     }
 }
+
